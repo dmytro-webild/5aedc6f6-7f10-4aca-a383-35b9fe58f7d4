@@ -54,7 +54,7 @@ export default function HomePage() {
               label: "Arborist Care",
               title: "Arborist Consultations & Health Assessments",
               description: "Receive expert guidance on tree disease diagnosis, structural safety, and long-term vitality from an ISA Certified Arborist.",
-              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/2024-10-30-1920w.jpg",
+              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/2024-10-30-1920w.jpg?_wi=1",
               imageAlt: "Arborist inspecting tree health and foliage",
               cta: {
                 text: "Schedule Consultation",
@@ -65,7 +65,7 @@ export default function HomePage() {
               label: "24/7 Response",
               title: "Emergency & Full Tree Removal",
               description: "Prompt, safe removal of hazardous or storm-damaged trees, using precision sectional lowering in tight residential quarters.",
-              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/Screen-Shot-2024-08-01-at-10.30.31-AM-1920w-7ad6441f-1920w.webp",
+              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/Screen-Shot-2024-08-01-at-10.30.31-AM-1920w-7ad6441f-1920w.webp?_wi=1",
               imageAlt: "Tree service crew safely removing a large tree",
               cta: {
                 text: "Call 571-290-4958",
@@ -87,7 +87,7 @@ export default function HomePage() {
               label: "Property Care",
               title: "Stump Grinding, Land Clearing & Lawn Care",
               description: "Efficiently grind stumps below ground level, clear brush for new projects, and maintain hardscaping, mowing, and snow removal.",
-              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/76cddb39-a6e8-413e-bec6-fbcc9c06f4b0-1920w.jpeg",
+              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/76cddb39-a6e8-413e-bec6-fbcc9c06f4b0-1920w.jpeg?_wi=1",
               imageAlt: "Stump grinding and property clearing operations",
               cta: {
                 text: "Explore Services",
@@ -108,7 +108,7 @@ export default function HomePage() {
               tag: "Tree Removal",
               meta: "Safe & Precise",
               description: "Careful sectional lowering and complete tree removal near home structures in Manassas, VA, leaving the yard safe and immaculate.",
-              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/Screen-Shot-2024-08-01-at-10.30.31-AM-1920w-7ad6441f-1920w.webp",
+              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/Screen-Shot-2024-08-01-at-10.30.31-AM-1920w-7ad6441f-1920w.webp?_wi=2",
               imageAlt: "Emergency tree removal in tight residential yard",
               href: "#contact"
             },
@@ -117,7 +117,7 @@ export default function HomePage() {
               tag: "Tree Pruning",
               meta: "Certified Arborist",
               description: "Selective pruning to remove deadwood, increase airflow, and restore natural balance and shade to mature trees.",
-              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/968A5B91-59A3-4C7A-A073-768E234089E2-1920w.jpeg",
+              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/968A5B91-59A3-4C7A-A073-768E234089E2-1920w.jpeg?_wi=1",
               imageAlt: "Professional tree crown pruning and trimming",
               href: "#contact"
             },
@@ -135,7 +135,7 @@ export default function HomePage() {
               tag: "Land Clearing",
               meta: "Full Lot Clear",
               description: "Clearing thick brush, unwanted trees, and heavy debris to create a clean, usable canvas for landscaping.",
-              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/76cddb39-a6e8-413e-bec6-fbcc9c06f4b0-1920w.jpeg",
+              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/76cddb39-a6e8-413e-bec6-fbcc9c06f4b0-1920w.jpeg?_wi=2",
               imageAlt: "Heavy equipment clearing land and trees",
               href: "#contact"
             }
@@ -152,13 +152,13 @@ export default function HomePage() {
             {
               title: "Free On-Site Assessment",
               description: "ISA Certified Arborist Edwin Medina evaluates your trees, assesses safety hazards, and gives you an honest, transparent estimate.",
-              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/2024-10-30-1920w.jpg",
+              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/2024-10-30-1920w.jpg?_wi=2",
               imageAlt: "Arborist inspecting tree and landscape"
             },
             {
               title: "Strategic Safety & Rigging",
               description: "We map out rigging paths, drop zones, and protective equipment to safeguard your home, driveway, and surrounding lawn.",
-              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/Screen-Shot-2024-08-01-at-10.30.31-AM-1920w-7ad6441f-1920w.webp",
+              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/Screen-Shot-2024-08-01-at-10.30.31-AM-1920w-7ad6441f-1920w.webp?_wi=3",
               imageAlt: "Safety setup for tree care"
             },
             {
@@ -170,7 +170,7 @@ export default function HomePage() {
             {
               title: "Stump Grinding & Debris Cleanup",
               description: "We grind stumps below surface, haul away logs and branches, rake the lawn clean, and leave your property looking immaculate.",
-              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/76cddb39-a6e8-413e-bec6-fbcc9c06f4b0-1920w.jpeg",
+              imageSrc: "https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/76cddb39-a6e8-413e-bec6-fbcc9c06f4b0-1920w.jpeg?_wi=3",
               imageAlt: "Thorough cleanup after tree service"
             }
           ]}
@@ -216,7 +216,7 @@ export default function HomePage() {
           role="Verified Homeowner"
           company="Manassas, VA"
           avatarSrc="https://img.b2bpic.net/free-photo/happy-young-caucasian-brunette-woman-pink-clothes-looking-camera-outdoors-lifestyle-concept_197531-32598.jpg"
-          imageSrc="https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/968A5B91-59A3-4C7A-A073-768E234089E2-1920w.jpeg"
+          imageSrc="https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/968A5B91-59A3-4C7A-A073-768E234089E2-1920w.jpeg?_wi=2"
           imageAlt="Edwins Tree & Garden project completed safely"
         />
       </div>
