@@ -215,7 +215,7 @@ export default function HomePage() {
           name="Lindsay S."
           role="Verified Homeowner"
           company="Manassas, VA"
-          avatarSrc="photo://portrait of happy customer"
+          avatarSrc="https://img.b2bpic.net/free-photo/happy-young-caucasian-brunette-woman-pink-clothes-looking-camera-outdoors-lifestyle-concept_197531-32598.jpg"
           imageSrc="https://irp.cdn-website.com/944f002c/dms3rep/multi/opt/968A5B91-59A3-4C7A-A073-768E234089E2-1920w.jpeg"
           imageAlt="Edwins Tree & Garden project completed safely"
         />
