@@ -1,4 +1,4 @@
-import HeroSequenceTyped from "@/components/sections/hero/HeroSequenceTyped";
+import ScreenWellHero from "@/components/showcase/ScreenWellHero";
 import FeaturesExpandCards from "@/components/sections/features/FeaturesExpandCards";
 import GalleryNotchCases from "@/components/sections/gallery/GalleryNotchCases";
 import ProcessStickyNotchSteps from "@/components/sections/features/ProcessStickyNotchSteps";
@@ -15,15 +15,11 @@ export default function HomePage() {
         brand="Vision Marketing + Advertising"
       />
 
-      <div id="home" data-webild-section="HeroSequenceTyped" data-webild-section-id="HeroSequenceTyped-1" data-section="home" data-scene>
-        <HeroSequenceTyped
+      <div id="home" data-webild-section="ScreenWellHero" data-webild-section-id="ScreenWellHero-1" data-section="home" data-scene>
+        <ScreenWellHero
           label="Vision Marketing"
-          title="Strategic Marketing"
-          lines={[
-            "Strategic marketing.",
-            "Powerful digital presence.",
-            "Measurable growth."
-          ]}
+          title="Strategic Marketing. Powerful Digital Presence. Measurable Growth."
+          description="At Vision Marketing + Advertising, we help businesses grow through strategic digital marketing, creative solutions, and data-driven advertising."
           primaryButton={{
             text: "Schedule a Consultation",
             href: "#contact"
@@ -32,10 +28,20 @@ export default function HomePage() {
             text: "Explore Our Services",
             href: "#platform"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/wooden-desk-with-mouse-envelopes_1134-198.jpg"
-          imageAlt="wooden desk with mouse and envelopes"
-          introDelay={2.1}
-          scrollHint="Scroll to explore"
+          screens={[
+            "https://img.b2bpic.net/free-photo/homepage-seen-laptop-screen_23-2149416719.jpg",
+            "https://img.b2bpic.net/free-photo/digital-devices-displaying-company-data_482257-119238.jpg",
+            "https://img.b2bpic.net/free-photo/strategy-performance-target-report-analytics-concept_53876-163287.jpg",
+            "https://img.b2bpic.net/free-photo/vacant-table-with-computer-research_482257-119212.jpg",
+            "https://img.b2bpic.net/free-photo/group-businesspeople-planning-social-media-application_23-2147847539.jpg",
+            "https://img.b2bpic.net/free-photo/top-view-businessman-writing-online-profit-stickey-notes-working-management-strategy_482257-15640.jpg",
+            "https://img.b2bpic.net/free-photo/programming-background-collage_23-2149901766.jpg",
+            "https://img.b2bpic.net/free-photo/arrangement-with-desk-notes-wall_23-2148128327.jpg",
+            "https://img.b2bpic.net/free-photo/wooden-desk-with-mouse-envelopes_1134-198.jpg",
+            "https://img.b2bpic.net/free-photo/empty-startup-office-displays-statistics_482257-119484.jpg",
+            "https://img.b2bpic.net/free-photo/financial-application-ui-pc-screen-showing-company-revenue_482257-119232.jpg",
+            "https://img.b2bpic.net/free-photo/business-concept-with-copy-space-office-desk-table-with-pen-focus-analysis-chart-computer-notebook-cup-coffee-desk-vintage-tone-retro-filter-selective-focus_1418-535.jpg"
+          ]}
         />
       </div>
 
