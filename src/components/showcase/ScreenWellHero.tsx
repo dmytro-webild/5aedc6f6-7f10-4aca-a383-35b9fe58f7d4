@@ -57,12 +57,12 @@ function createFallbackTexture(name: string) {
   canvas.height = 400;
   const ctx = canvas.getContext("2d")!;
   const grad = ctx.createLinearGradient(0, 0, 640, 400);
-  grad.addColorStop(0, "#142844");
-  grad.addColorStop(1, "#1d3b64");
+  grad.addColorStop(0, "#142b1a");
+  grad.addColorStop(1, "#235330");
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, 640, 400);
 
-  ctx.fillStyle = "rgba(230, 91, 63, 0.15)";
+  ctx.fillStyle = "rgba(46, 111, 64, 0.15)";
   ctx.beginPath();
   ctx.arc(320, 200, 140, 0, Math.PI * 2);
   ctx.fill();
@@ -71,7 +71,7 @@ function createFallbackTexture(name: string) {
   ctx.font = "bold 24px sans-serif";
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
-  ctx.fillText(name || "Vision Marketing", 320, 200);
+  ctx.fillText(name || "Edwins Tree & Garden", 320, 200);
 
   const texture = new THREE.CanvasTexture(canvas);
   texture.colorSpace = THREE.SRGBColorSpace;
@@ -111,12 +111,12 @@ function makeCurvedScreen(width: number, height: number) {
 }
 
 const ScreenWellHero = ({
-  label = "Vision Marketing + Advertising",
-  title = "Strategic Marketing. Powerful Digital Presence. Measurable Growth.",
-  description = "At Vision Marketing + Advertising, we help businesses grow through strategic digital marketing, creative solutions, and data-driven advertising.",
+  label = "Edwins Tree & Garden Services LLC",
+  title = "Professional Tree Care & Arborist Services",
+  description = "Led by ISA Certified Arborist Edwin Medina. Expert tree removal, pruning, health assessments, and emergency tree care in Manassas, VA & Prince William County.",
   screens = DEFAULT_SCREENS,
-  primaryButton = { text: "Schedule a Consultation", href: "#contact" },
-  secondaryButton = { text: "Explore Our Services", href: "#platform" },
+  primaryButton = { text: "Call 571-290-4958", href: "tel:571-290-4958" },
+  secondaryButton = { text: "Request Free Estimate", href: "#contact" },
   length = 3,
   ariaLabel,
   className,
