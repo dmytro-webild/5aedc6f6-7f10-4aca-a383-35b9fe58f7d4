@@ -82,7 +82,7 @@ export default function HomePage() {
               label: "Web Development",
               title: "Website Design",
               description: "Responsive, high-conversion websites optimized for performance, speed, and brand credibility.",
-              imageSrc: "https://img.b2bpic.net/free-photo/programming-background-collage_23-2149901766.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Nnu9vXU4JdXEsyQUgJomWuYItm/uploaded-1798751647458-ektdfyc0.jpg",
               imageAlt: "Programming background collage",
               cta: {
                 text: "Explore Web",
