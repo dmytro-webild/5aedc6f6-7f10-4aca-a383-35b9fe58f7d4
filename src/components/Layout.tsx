@@ -83,6 +83,10 @@ export default function Layout() {
             {
               text: "YouTube",
               href: "#"
+            },
+            {
+              text: "Instagram",
+              href: "https://www.instagram.com/visionyourmedia/"
             }
           ]}
           copyright="© 2026 Vision Marketing + Advertising. All rights reserved."
