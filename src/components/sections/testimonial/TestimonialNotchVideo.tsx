@@ -17,6 +17,7 @@ type TestimonialNotchVideoProps = {
   company?: string;
   avatarSrc?: string;
   avatarAlt?: string;
+  avatarVariant?: "avatar" | "logo";
   imageSrc: string;
   imageAlt?: string;
   videoSrc?: string;
@@ -24,7 +25,7 @@ type TestimonialNotchVideoProps = {
   className?: string;
 };
 
-const TestimonialNotchVideo = ({ label, quote, name, role, company, avatarSrc, avatarAlt, imageSrc, imageAlt = "", videoSrc, ariaLabel, className }: TestimonialNotchVideoProps) => {
+const TestimonialNotchVideo = ({ label, quote, name, role, company, avatarSrc, avatarAlt, avatarVariant = "avatar", imageSrc, imageAlt = "", videoSrc, ariaLabel, className }: TestimonialNotchVideoProps) => {
   const sectionRef = useRef<HTMLElement>(null);
   const reduce = useReducedMotion();
   const kit = useKitMotion();
@@ -63,9 +64,25 @@ const TestimonialNotchVideo = ({ label, quote, name, role, company, avatarSrc, a
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.6 }}
           transition={{ duration: kit.slow, ease: kit.ease, delay: 0.5 }}
-          className="mt-[clamp(2rem,4vw,3rem)] flex max-w-full flex-col items-center gap-[1rem] border-t border-white/20 pt-[clamp(1.25rem,2vw,1.75rem)] text-center sm:flex-row sm:text-left"
+          className={cn(
+            "mt-[clamp(2rem,4vw,3rem)] flex max-w-full flex-col items-center border-t border-white/20 pt-[clamp(1.25rem,2vw,1.75rem)] text-center sm:flex-row sm:text-left",
+            avatarVariant === "logo" ? "gap-[1.25rem]" : "gap-[1rem]",
+          )}
         >
-          {avatarSrc && <Media src={avatarSrc} alt={avatarAlt ?? name} loading="lazy" decoding="async" className="size-[3rem] shrink-0 rounded-full object-cover" />}
+          {avatarSrc &&
+            (avatarVariant === "logo" ? (
+              <div className="flex h-[5.5rem] w-[11rem] shrink-0 items-center justify-center overflow-hidden rounded-[var(--radius-image)] bg-background shadow-[0_0.75rem_2rem_-0.5rem_color-mix(in_srgb,black_45%,transparent)] ring-1 ring-white/25 sm:h-[6rem] sm:w-[12rem]">
+                <Media
+                  src={avatarSrc}
+                  alt={avatarAlt ?? name}
+                  loading="lazy"
+                  decoding="async"
+                  className="size-full scale-[1.24] object-cover object-[50%_34%]"
+                />
+              </div>
+            ) : (
+              <Media src={avatarSrc} alt={avatarAlt ?? name} loading="lazy" decoding="async" className="size-[3rem] shrink-0 rounded-full object-cover" />
+            ))}
           <div className="flex min-w-0 flex-col items-center gap-[0.375rem] sm:items-start">
             <p className="text-[length:var(--text-body)] font-medium leading-[1.2] [overflow-wrap:anywhere]">{name}</p>
             {meta && (
