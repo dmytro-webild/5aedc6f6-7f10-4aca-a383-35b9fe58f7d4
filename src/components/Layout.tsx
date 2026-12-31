@@ -78,7 +78,7 @@ export default function Layout() {
           socials={[
             {
               text: "LinkedIn",
-              href: "#"
+              href: "https://www.linkedin.com/in/vilarroel-enterprises-llc-undefined-aa99a2459/"
             },
             {
               text: "YouTube",
