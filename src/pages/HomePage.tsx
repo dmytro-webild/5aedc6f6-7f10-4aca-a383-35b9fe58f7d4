@@ -95,7 +95,6 @@ export default function HomePage() {
 
       <div id="gallery-notch-cases" data-webild-section="GalleryNotchCases" data-webild-section-id="GalleryNotchCases-1" data-section="gallery-notch-cases">
         <GalleryNotchCases
-          label="Client Work"
           title="Proven Campaign Results for Growing Brands"
           items={[
             {
