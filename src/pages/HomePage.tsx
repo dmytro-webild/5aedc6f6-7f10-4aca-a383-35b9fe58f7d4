@@ -98,39 +98,13 @@ export default function HomePage() {
           title="Proven Campaign Results for Growing Brands"
           items={[
             {
-              title: "Enterprise E-Commerce Paid Search Strategy",
-              tag: "Google Ads",
-              meta: "+340% ROI",
-              description: "Scaled revenue through targeted keyword restructuring, negative match optimization, and automated bidding strategies across high-intent search terms.",
               imageSrc: "https://img.b2bpic.net/free-photo/vacant-table-with-computer-research_482257-119212.jpg",
               imageAlt: "Vacant table with computer for research",
               href: "#contact"
             },
             {
-              title: "B2B SaaS Lead Generation & Content Campaign",
-              tag: "Social Media",
-              meta: "2.8x Leads",
-              description: "Developed authority-building social campaigns, interactive ad creatives, and high-converting landing pages that drove qualified B2B inquiries.",
               imageSrc: "https://img.b2bpic.net/free-photo/group-businesspeople-planning-social-media-application_23-2147847539.jpg",
               imageAlt: "Group of businesspeople planning on social media application",
-              href: "#contact"
-            },
-            {
-              title: "Local Healthcare Organic Search Optimization",
-              tag: "SEO Strategy",
-              meta: "Top Rank #1",
-              description: "Optimized technical site architecture, local schema, and targeted content to achieve front-page dominance in competitive regional markets.",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-businessman-writing-online-profit-stickey-notes-working-management-strategy_482257-15640.jpg",
-              imageAlt: "Top view of businessman writing online profit on stickey notes working at management strategy",
-              href: "#contact"
-            },
-            {
-              title: "Custom Web Redesign & Conversion Optimization",
-              tag: "Web Design",
-              meta: "+185% Convs",
-              description: "Built a high-performance corporate website designed for speed, mobile responsiveness, and seamless user conversion pathways.",
-              imageSrc: "https://img.b2bpic.net/free-photo/homepage-seen-laptop-screen_23-2149416719.jpg",
-              imageAlt: "Homepage seen on laptop screen",
               href: "#contact"
             }
           ]}

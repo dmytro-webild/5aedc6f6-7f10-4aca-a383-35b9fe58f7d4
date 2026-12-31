@@ -11,7 +11,7 @@ import Media from "@/components/kit/Media";
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
 type Case = {
-  title: string;
+  title?: string;
   tag?: string;
   meta?: string;
   description?: string;
@@ -39,9 +39,10 @@ const GalleryNotchCases = ({ label, title, items, ariaLabel, className }: Galler
   const card = ({ item, index }: { item: Case; index: number }) => {
     const tall = items.length > 1 && index % 2 === 0;
     const Tag = item.href ? "a" : "div";
+    const hasMeta = Boolean(item.tag || item.meta);
     return (
       <motion.li
-        key={`${index}-${item.title}`}
+        key={`${index}-${item.title ?? item.imageSrc}`}
         initial={reduce ? false : { opacity: 0, y: kit.distance }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "0px 0px -8% 0px" }}
@@ -59,22 +60,26 @@ const GalleryNotchCases = ({ label, title, items, ariaLabel, className }: Galler
               <Media src={item.imageSrc} alt={item.imageAlt ?? ""} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />
             </TerminalNotch>
           </TerminalReveal>
-          <div className="mt-[clamp(1.25rem,2vw,1.75rem)] flex items-baseline justify-between gap-4 border-t border-foreground/15 pt-[clamp(1rem,1.6vw,1.25rem)]">
-            <div className="min-w-0 font-mono text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[var(--label-tracking)] text-muted-foreground [overflow-wrap:anywhere]">
-              <div aria-hidden="true" className="inline">{`${pad(index + 1)}${item.tag ? " " : ""}`}</div>
-              {item.tag && <p className="inline">{item.tag}</p>}
+          {hasMeta && (
+            <div className="mt-[clamp(1.25rem,2vw,1.75rem)] flex items-baseline justify-between gap-4 border-t border-foreground/15 pt-[clamp(1rem,1.6vw,1.25rem)]">
+              <div className="min-w-0 font-mono text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[var(--label-tracking)] text-muted-foreground [overflow-wrap:anywhere]">
+                <div aria-hidden="true" className="inline">{`${pad(index + 1)}${item.tag ? " " : ""}`}</div>
+                {item.tag && <p className="inline">{item.tag}</p>}
+              </div>
+              {item.meta && (
+                <p className="shrink-0 whitespace-nowrap font-mono text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[var(--label-tracking)] text-muted-foreground">
+                  {item.meta}
+                </p>
+              )}
             </div>
-            {item.meta && (
-              <p className="shrink-0 whitespace-nowrap font-mono text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[var(--label-tracking)] text-muted-foreground">
-                {item.meta}
-              </p>
-            )}
-          </div>
-          <div className="mt-[clamp(0.75rem,1.2vw,1rem)] max-w-[22em]">
-            <h3 className="inline bg-[linear-gradient(currentColor,currentColor)] bg-[length:0%_1px] bg-left-bottom bg-no-repeat pb-[0.1em] text-[length:var(--text-h3)] leading-[1.15] tracking-[-0.02em] transition-[background-size] duration-700 ease-[cubic-bezier(0.19,1,0.22,1)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere] group-hover:bg-[length:100%_1px]">
-              {item.title}
-            </h3>
-          </div>
+          )}
+          {item.title && (
+            <div className="mt-[clamp(0.75rem,1.2vw,1rem)] max-w-[22em]">
+              <h3 className="inline bg-[linear-gradient(currentColor,currentColor)] bg-[length:0%_1px] bg-left-bottom bg-no-repeat pb-[0.1em] text-[length:var(--text-h3)] leading-[1.15] tracking-[-0.02em] transition-[background-size] duration-700 ease-[cubic-bezier(0.19,1,0.22,1)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere] group-hover:bg-[length:100%_1px]">
+                {item.title}
+              </h3>
+            </div>
+          )}
           {item.description && (
             <p className="mt-[clamp(0.75rem,1.2vw,1rem)] max-w-[34rem] text-pretty text-[length:var(--text-body)] leading-[1.4] tracking-[0.02em] text-muted-foreground">{item.description}</p>
           )}
