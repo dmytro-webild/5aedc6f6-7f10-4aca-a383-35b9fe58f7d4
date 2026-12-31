@@ -49,7 +49,7 @@ export default function HomePage() {
               label: "PPC Ads",
               title: "Google Ads",
               description: "Full campaign management: keyword research, audience targeting, and budget conversion optimization.",
-              imageSrc: "https://img.b2bpic.net/free-photo/digital-devices-displaying-company-data_482257-119238.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Nnu9vXU4JdXEsyQUgJomWuYItm/uploaded-1798750480085-7pzkhove.webp",
               imageAlt: "Digital devices displaying company data",
               cta: {
                 text: "Explore Ads",
