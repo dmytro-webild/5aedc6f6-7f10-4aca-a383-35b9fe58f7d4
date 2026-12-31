@@ -65,10 +65,6 @@ export default function Layout() {
               title: "Company",
               links: [
                 {
-                  text: "About Our Agency",
-                  href: "#about"
-                },
-                {
                   text: "Our Four-Step Process",
                   href: "#process"
                 },
