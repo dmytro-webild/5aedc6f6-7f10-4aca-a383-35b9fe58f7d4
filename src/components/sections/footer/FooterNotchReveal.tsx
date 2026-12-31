@@ -15,6 +15,7 @@ type FooterNotchRevealProps = {
   logoSrc?: string;
   note?: string;
   columns?: Column[];
+  socialsTitle?: string;
   socials?: Link[];
   copyright?: string;
   legal?: string;
@@ -22,7 +23,7 @@ type FooterNotchRevealProps = {
   className?: string;
 };
 
-const FooterNotchReveal = ({ brand, logoSrc, note, columns = [], socials = [], copyright, legal, ariaLabel, className }: FooterNotchRevealProps) => {
+const FooterNotchReveal = ({ brand, logoSrc, note, columns = [], socialsTitle, socials = [], copyright, legal, ariaLabel, className }: FooterNotchRevealProps) => {
   const ref = useRef<HTMLElement>(null);
   const reduce = useReducedMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end end"] });
@@ -48,7 +49,7 @@ const FooterNotchReveal = ({ brand, logoSrc, note, columns = [], socials = [], c
               <div className="grid min-w-0 grid-cols-2 gap-x-[var(--gap)] gap-y-[clamp(2.5rem,5vw,3rem)] sm:grid-cols-3 lg:col-span-8 lg:col-start-5 xl:col-span-7 xl:col-start-6">
                 {columns.map((column, i) => (
                   <nav key={`${i}-${column.title}`} aria-label={column.title} className="min-w-0">
-                    <p className="font-mono text-[0.6875rem] font-semibold uppercase leading-none tracking-[var(--label-tracking)]">{column.title}</p>
+                    <p className="font-mono text-[0.6875rem] font-semibold uppercase leading-none tracking-[var(--label-tracking)] underline decoration-1 underline-offset-[0.35rem]">{column.title}</p>
                     <ul className="mt-[clamp(1.5rem,3vw,2.25rem)] flex flex-col gap-[0.6rem]">
                       {column.links.map((link, j) => (
                         <li key={`${j}-${link.text}`}>
@@ -61,8 +62,11 @@ const FooterNotchReveal = ({ brand, logoSrc, note, columns = [], socials = [], c
                   </nav>
                 ))}
                 {socials.length > 0 && (
-                  <nav aria-label="Social" className="col-span-2 min-w-0 sm:col-span-1">
-                    <ul className="flex flex-wrap gap-x-[1.25rem] gap-y-[0.75rem] sm:flex-col">
+                  <nav aria-label={socialsTitle ?? "Social"} className="col-span-2 min-w-0 sm:col-span-1">
+                    {socialsTitle && (
+                      <p className="font-mono text-[0.6875rem] font-semibold uppercase leading-none tracking-[var(--label-tracking)] underline decoration-1 underline-offset-[0.35rem]">{socialsTitle}</p>
+                    )}
+                    <ul className={cn("flex flex-wrap gap-x-[1.25rem] gap-y-[0.75rem] sm:flex-col", socialsTitle && "mt-[clamp(1.5rem,3vw,2.25rem)]")}>
                       {socials.map((social, i) => {
                         const external = /^https?:\/\//i.test(social.href);
                         return (
