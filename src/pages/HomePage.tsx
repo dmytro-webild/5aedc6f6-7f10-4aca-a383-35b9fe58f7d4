@@ -113,8 +113,8 @@ export default function HomePage() {
             {
               title: "Execute",
               description: "Our creative teams deploy your campaigns with precision, monitoring every metric for optimal impact.",
-              imageSrc: "https://img.b2bpic.net/free-photo/male-female-graphic-designers-interacting-with-each-other_1170-2975.jpg",
-              imageAlt: "Male and female graphic designers interacting with each other"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Nnu9vXU4JdXEsyQUgJomWuYItm/uploaded-1798753612320-7ufo3w2j.png",
+              imageAlt: "Team collaborating around a conference table in front of analytics, campaign performance, and social media dashboard screens"
             },
             {
               title: "Optimize",
