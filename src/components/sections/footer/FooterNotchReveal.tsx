@@ -63,13 +63,21 @@ const FooterNotchReveal = ({ brand, logoSrc, note, columns = [], socials = [], c
                 {socials.length > 0 && (
                   <nav aria-label="Social" className="col-span-2 min-w-0 sm:col-span-1">
                     <ul className="flex flex-wrap gap-x-[1.25rem] gap-y-[0.75rem] sm:flex-col">
-                      {socials.map((social, i) => (
-                        <li key={`${i}-${social.text}`}>
-                          <a href={social.href} className="btn-link text-deep-foreground hover:text-accent">
-                            {social.text}
-                          </a>
-                        </li>
-                      ))}
+                      {socials.map((social, i) => {
+                        const external = /^https?:\/\//i.test(social.href);
+                        return (
+                          <li key={`${i}-${social.text}`}>
+                            <a
+                              href={social.href}
+                              target={external ? "_blank" : undefined}
+                              rel={external ? "noopener noreferrer" : undefined}
+                              className="btn-link text-deep-foreground hover:text-accent"
+                            >
+                              {social.text}
+                            </a>
+                          </li>
+                        );
+                      })}
                     </ul>
                   </nav>
                 )}
