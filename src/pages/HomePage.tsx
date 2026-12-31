@@ -142,6 +142,7 @@ export default function HomePage() {
           role="CEO"
           company="Tree Removal Company"
           avatarSrc="https://storage.googleapis.com/webild/users/user_3Nnu9vXU4JdXEsyQUgJomWuYItm/uploaded-1798754037201-1ksfzrvy.jpg"
+          avatarVariant="logo"
           imageSrc="https://img.b2bpic.net/free-photo/angry-manager-office-berating-worker-hitting-performance-targets_482257-126645.jpg"
           imageAlt="Angry manager in office berating worker for not hitting performance targets"
         />
