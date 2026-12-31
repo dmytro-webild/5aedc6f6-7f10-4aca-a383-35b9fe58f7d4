@@ -75,6 +75,7 @@ export default function Layout() {
               ]
             }
           ]}
+          socialsTitle="Social Media"
           socials={[
             {
               text: "LinkedIn",
