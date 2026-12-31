@@ -138,7 +138,7 @@ export default function HomePage() {
         <TestimonialNotchVideo
           label="Client Success"
           quote="Vision Marketing + Advertising transformed our campaigns, doubling our qualified lead volume and boosting ROI in six months."
-          name="Sarah J."
+          name="Edwin's Tree and Garden"
           role="CEO"
           company="Growth Partners"
           avatarSrc="https://img.b2bpic.net/free-photo/smiling-young-woman-typing-her-laptop_231208-13559.jpg"
