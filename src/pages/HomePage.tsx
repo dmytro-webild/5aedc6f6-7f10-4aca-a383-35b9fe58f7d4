@@ -1,6 +1,5 @@
 import HeroSequenceTyped from "@/components/sections/hero/HeroSequenceTyped";
 import FeaturesExpandCards from "@/components/sections/features/FeaturesExpandCards";
-import GalleryNotchCases from "@/components/sections/gallery/GalleryNotchCases";
 import ProcessStickyNotchSteps from "@/components/sections/features/ProcessStickyNotchSteps";
 import AboutCentredStatementLogos from "@/components/sections/about/AboutCentredStatementLogos";
 import TestimonialNotchVideo from "@/components/sections/testimonial/TestimonialNotchVideo";
@@ -88,24 +87,6 @@ export default function HomePage() {
                 text: "Explore Web",
                 href: "#contact"
               }
-            }
-          ]}
-        />
-      </div>
-
-      <div id="gallery-notch-cases" data-webild-section="GalleryNotchCases" data-webild-section-id="GalleryNotchCases-1" data-section="gallery-notch-cases">
-        <GalleryNotchCases
-          title="Proven Campaign Results for Growing Brands"
-          items={[
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/vacant-table-with-computer-research_482257-119212.jpg",
-              imageAlt: "Vacant table with computer for research",
-              href: "#contact"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/group-businesspeople-planning-social-media-application_23-2147847539.jpg",
-              imageAlt: "Group of businesspeople planning on social media application",
-              href: "#contact"
             }
           ]}
         />
