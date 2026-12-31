@@ -131,23 +131,6 @@ export default function HomePage() {
         <AboutCentredStatementLogos
           label="Why Choose Us"
           title="We combine strategy, creativity, and analytics to drive consistent digital growth for your business."
-          items={[
-            {
-              name: "Google Partner"
-            },
-            {
-              name: "Meta Premier"
-            },
-            {
-              name: "HubSpot Partner"
-            },
-            {
-              name: "Semrush Agency"
-            },
-            {
-              name: "Clutch Elite"
-            }
-          ]}
         />
       </div>
 
