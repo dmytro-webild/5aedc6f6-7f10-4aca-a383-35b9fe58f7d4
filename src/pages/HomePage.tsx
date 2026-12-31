@@ -140,7 +140,7 @@ export default function HomePage() {
           quote="Vision Marketing + Advertising transformed our campaigns, doubling our qualified lead volume and boosting ROI in six months."
           name="Edwin's Tree and Garden"
           role="CEO"
-          company="Growth Partners"
+          company="Tree Removal Company"
           avatarSrc="https://img.b2bpic.net/free-photo/smiling-young-woman-typing-her-laptop_231208-13559.jpg"
           imageSrc="https://img.b2bpic.net/free-photo/angry-manager-office-berating-worker-hitting-performance-targets_482257-126645.jpg"
           imageAlt="Angry manager in office berating worker for not hitting performance targets"
