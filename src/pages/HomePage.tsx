@@ -60,7 +60,7 @@ export default function HomePage() {
               label: "Social Media",
               title: "Social Strategy",
               description: "Comprehensive strategy, content creation, scheduling, and active community engagement.",
-              imageSrc: "https://img.b2bpic.net/free-photo/arrangement-with-desk-notes-wall_23-2148128327.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Nnu9vXU4JdXEsyQUgJomWuYItm/uploaded-1798750919391-9nxg5fwn.webp",
               imageAlt: "Arrangement with desk and notes on wall",
               cta: {
                 text: "Explore Social",
@@ -71,7 +71,7 @@ export default function HomePage() {
               label: "SEO Growth",
               title: "SEO Services",
               description: "Technical SEO, content strategy, and on-page optimization to rank higher on search engines.",
-              imageSrc: "https://img.b2bpic.net/free-photo/strategy-performance-target-report-analytics-concept_53876-163287.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Nnu9vXU4JdXEsyQUgJomWuYItm/uploaded-1798750871505-edaamumc.jpg",
               imageAlt: "Strategy Performance Target Report Analytics Concept",
               cta: {
                 text: "Explore SEO",
