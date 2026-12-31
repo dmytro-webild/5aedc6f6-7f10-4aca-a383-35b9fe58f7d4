@@ -82,7 +82,7 @@ export default function Layout() {
             },
             {
               text: "YouTube",
-              href: "#"
+              href: "https://www.youtube.com/channel/UCbN9AlSwWyv1rPddduFv9RQ"
             },
             {
               text: "Instagram",
